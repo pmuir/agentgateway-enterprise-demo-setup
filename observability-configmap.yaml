@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: agentgateway-config
+data:
+  config.yaml: |-
+    config:
+      tracing:
+        otlpProtocol: grpc
+        otlpEndpoint: http://kagent-enterprise-ui.kagent.svc.cluster.local:4317
+        randomSampling: true

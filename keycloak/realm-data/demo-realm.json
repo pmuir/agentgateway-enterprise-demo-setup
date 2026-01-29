@@ -1,0 +1,215 @@
+{
+  "accessCodeLifespan": 60,
+  "accessCodeLifespanLogin": 1800,
+  "accessCodeLifespanUserAction": 300,
+  "accessTokenLifespan": 300,
+  "actionTokenGeneratedByAdminLifespan": 43200,
+  "actionTokenGeneratedByUserLifespan": 300,
+  "bruteForceProtected": false,
+  "clients": [
+    {
+      "attributes": {
+        "access.token.lifespan": "300"
+      },
+      "clientId": "kagent-ui",
+      "description": "Agent Gateway UI Client",
+      "directAccessGrantsEnabled": true,
+      "enabled": true,
+      "implicitFlowEnabled": false,
+      "name": "Agent Gateway UI",
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "redirectUris": [
+        "*"
+      ],
+      "serviceAccountsEnabled": false,
+      "standardFlowEnabled": true,
+      "webOrigins": [
+        "*"
+      ]
+    }
+  ],
+  "editUsernameAllowed": false,
+  "enabled": true,
+  "failureFactor": 30,
+  "id": "demo",
+  "maxDeltaTimeSeconds": 43200,
+  "maxFailureWaitSeconds": 900,
+  "minimumQuickLoginWaitSeconds": 60,
+  "permanentLockout": false,
+  "quickLoginCheckMilliSeconds": 1000,
+  "realm": "demo",
+  "resetPasswordAllowed": false,
+  "ssoSessionIdleTimeout": 1800,
+  "ssoSessionMaxLifespan": 36000,
+  "users": [
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "createdTimestamp": 1755712726621,
+      "disableableCredentialTypes": [],
+      "email": "admin@agentgateway-enterprise-demo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "admin",
+      "id": "acf04f2b-f529-45ef-a2d8-5311fc3c8301",
+      "lastName": "admin",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "admin"
+    },
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "attributes": {
+        "may_act": [
+          "{\"sub\": \"system:serviceaccount:mcp-example-2:agent-sa\"}"
+        ]
+      },
+      "createdTimestamp": 1763225622417,
+      "disableableCredentialTypes": [],
+      "email": "keith.babo@solo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "Keith",
+      "id": "888356eb-76a6-4d80-b001-624fb178734a",
+      "lastName": "Babo",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "keith.babo@solo.io"
+    },
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "attributes": {
+        "may_act": [
+          "{\"sub\": \"system:serviceaccount:mcp-example-2:agent-sa\"}"
+        ]
+      },
+      "createdTimestamp": 1763225429768,
+      "disableableCredentialTypes": [],
+      "email": "peter.muir+2@solo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "Pete",
+      "id": "011c735a-f734-42d6-8827-972dc4c36e40",
+      "lastName": "Muir",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "peter.muir+2@solo.io"
+    },
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "attributes": {
+        "may_act": [
+          "{\"sub\": \"system:serviceaccount:camara-mcp:agent-sa\"}"
+        ]
+      },
+      "createdTimestamp": 1763225509375,
+      "disableableCredentialTypes": [],
+      "email": "peter.muir+camara@solo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "Pete",
+      "id": "6849fa75-2019-48f6-9fbf-13bd01aa0a88",
+      "lastName": "Muir",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "peter.muir+camara@solo.io"
+    },
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "attributes": {
+        "may_act": [
+          "{\"sub\": \"system:serviceaccount:mcp-example:agent-sa\"}"
+        ]
+      },
+      "createdTimestamp": 1762798218459,
+      "disableableCredentialTypes": [],
+      "email": "peter.muir@solo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "Peter",
+      "id": "0633753c-32ba-4f06-a3bf-4a217d28b0bd",
+      "lastName": "Muir",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "peter.muir@solo.io"
+    },
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "createdTimestamp": 1755712811381,
+      "disableableCredentialTypes": [],
+      "email": "reader@agentgateway-enterprise-demo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "reader",
+      "id": "ae63fa47-3164-42fb-af32-299b5e65dc68",
+      "lastName": "reader",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "reader"
+    },
+    {
+      "access": {
+        "impersonate": true,
+        "manage": true,
+        "manageGroupMembership": true,
+        "mapRoles": true,
+        "view": true
+      },
+      "createdTimestamp": 1755712773770,
+      "disableableCredentialTypes": [],
+      "email": "writer@agentgateway-enterprise-demo.io",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "writer",
+      "id": "db9d5595-30dd-4bf8-9ecc-143b43a64dd4",
+      "lastName": "writer",
+      "notBefore": 0,
+      "requiredActions": [],
+      "totp": false,
+      "username": "writer"
+    }
+  ],
+  "waitIncrementSeconds": 60
+}
